@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "Videoteca API",
+    "_postman_id": "videoteca-collection-001",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar peliculas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/peliculas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "peliculas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear genero",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"descripcion\": \"Drama\" }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/generos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "generos"
+          ]
+        }
+      }
+    }
+  ]
+}
